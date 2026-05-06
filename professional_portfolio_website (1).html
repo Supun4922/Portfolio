@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supun Indrajith | Advanced Portfolio</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    .gradient-text {
+      background: linear-gradient(90deg, #4f46e5, #06b6d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-950 text-white">
+
+<!-- Navbar -->
+<nav class="fixed w-full bg-gray-900/80 backdrop-blur z-50 p-4 flex justify-between items-center">
+  <h1 class="text-xl font-bold gradient-text">Supun</h1>
+  <div class="space-x-4">
+    <a href="#about" class="hover:text-cyan-400">About</a>
+    <a href="#projects" class="hover:text-cyan-400">Projects</a>
+    <a href="#contact" class="hover:text-cyan-400">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="h-screen flex flex-col justify-center items-center text-center">
+  <h1 class="text-5xl md:text-7xl font-bold mb-4" data-aos="fade-up">Hi, I'm <span class="gradient-text">Supun</span></h1>
+  <p class="text-xl text-gray-300 mb-6" data-aos="fade-up" data-aos-delay="200">IT Support | Networking | System Administration</p>
+  <div class="flex gap-4" data-aos="fade-up" data-aos-delay="400">
+    <a href="#projects" class="px-6 py-3 bg-cyan-500 rounded-full hover:bg-cyan-400 transition">View My Work</a>
+    <button onclick="openModal()" class="px-6 py-3 border border-cyan-400 rounded-full hover:bg-cyan-400 hover:text-black transition">View CV</button>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="p-10 max-w-5xl mx-auto" data-aos="fade-right">
+  <h2 class="text-3xl font-bold mb-4 gradient-text">About Me</h2>
+  <p class="text-gray-300 leading-relaxed">
+    I am an IT professional specializing in network infrastructure, system administration, and technical support. I have hands-on experience designing and managing enterprise-level systems and solving complex technical issues efficiently.
+  </p>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="p-10 bg-gray-900">
+  <h2 class="text-3xl font-bold mb-10 text-center gradient-text" data-aos="fade-up">Projects</h2>
+
+  <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+
+    <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:scale-105 transition" data-aos="zoom-in">
+      <h3 class="text-xl font-bold mb-2">Enterprise Network Deployment</h3>
+      <p class="text-gray-400">Designed and deployed scalable network for 45+ users using UniFi infrastructure, ensuring performance and reliability.</p>
+    </div>
+
+    <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:scale-105 transition" data-aos="zoom-in" data-aos-delay="200">
+      <h3 class="text-xl font-bold mb-2">IT Issue Tracking System</h3>
+      <p class="text-gray-400">Developed internal IT ticketing system using Google Forms and automation for efficient issue tracking.</p>
+    </div>
+
+    <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:scale-105 transition" data-aos="zoom-in" data-aos-delay="400">
+      <h3 class="text-xl font-bold mb-2">Hybrid Pharmacy Platform</h3>
+      <p class="text-gray-400">Architected a hybrid online-offline pharmacy platform with scalable backend design and UI planning.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="p-10 max-w-4xl mx-auto text-center" data-aos="fade-up">
+  <h2 class="text-3xl font-bold mb-6 gradient-text">Contact</h2>
+  <p class="text-gray-400 mb-4">Let's connect and work together.</p>
+  <p>Email: your@email.com</p>
+  <p>LinkedIn: linkedin.com/in/yourprofile</p>
+</section>
+
+<!-- Footer -->
+<footer class="text-center p-6 bg-gray-900 text-gray-500">
+  © 2026 Supun Indrajith
+</footer>
+
+<script>
+  AOS.init({ duration: 1000, once: true });
+</script>
+
+<!-- CV Modal -->
+<div id="cvModal" class="fixed inset-0 bg-black bg-opacity-80 hidden justify-center items-center z-50">
+  <div class="bg-gray-900 w-11/12 h-5/6 rounded-xl overflow-hidden relative">
+    <button onclick="closeModal()" class="absolute top-3 right-4 text-white text-2xl">&times;</button>
+    <iframe src="cv.pdf" class="w-full h-full"></iframe>
+  </div>
+</div>
+
+<script>
+  AOS.init({ duration: 1000, once: true });
+
+  function openModal() {
+    document.getElementById('cvModal').classList.remove('hidden');
+    document.getElementById('cvModal').classList.add('flex');
+  }
+
+  function closeModal() {
+    document.getElementById('cvModal').classList.remove('flex');
+    document.getElementById('cvModal').classList.add('hidden');
+  }
+</script>
+
+</body>
+</html>
